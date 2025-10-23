@@ -16,7 +16,7 @@ import { NoticeForm } from '../components';
 
 const initialState: NoticeFormProps = {
   title: '',
-  content: '',
+  description: '', //  description is the name of the field in the backend
   status: 0,
   recipientType: 'EV',
   recipientRole: 0,
